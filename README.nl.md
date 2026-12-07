@@ -47,4 +47,4 @@ Vervang `claude-code` door de [installatienaam van jouw client](docs/installatio
 - [Back-ups, alleen-lezen en offline toegang](docs/backups.nl.md)
 - [Schrijfrechten, bevestigingen en auditlog](docs/writes-and-audit.nl.md)
 - [Dekking van SnelStart Web](docs/knowledge-base-coverage.md)
-- [Ontwikkelen en uitgaven](docs/development.md) · [Gebruik en aansprakelijkheid](NOTICE.md#gebruik-en-aansprakelijkheid) · [Nieuwste versie](https://github.com/Martijn-minus/snelstart-web-mcp/releases/latest)
+- [Ontwikkelen en uitgaven](docs/development.md) · [MIT-licentie](LICENSE) · [Gebruik en aansprakelijkheid](NOTICE.md#gebruik-en-aansprakelijkheid) · [Nieuwste versie](https://github.com/Martijn-minus/snelstart-web-mcp/releases/latest)

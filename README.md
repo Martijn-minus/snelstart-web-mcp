@@ -49,4 +49,4 @@ Replace `claude-code` with your [client's installer target](https://github.com/M
 - [Backups, read-only access, and offline snapshots](https://github.com/Martijn-minus/snelstart-web-mcp/blob/main/docs/backups.md)
 - [Write permissions, approvals, and audit logs](https://github.com/Martijn-minus/snelstart-web-mcp/blob/main/docs/writes-and-audit.md)
 - [SnelStart Web feature coverage](https://github.com/Martijn-minus/snelstart-web-mcp/blob/main/docs/knowledge-base-coverage.md)
-- [Development and releases](https://github.com/Martijn-minus/snelstart-web-mcp/blob/main/docs/development.md) · [Usage and liability](https://github.com/Martijn-minus/snelstart-web-mcp/blob/main/NOTICE.md) · [Latest release](https://github.com/Martijn-minus/snelstart-web-mcp/releases/latest)
+- [Development and releases](https://github.com/Martijn-minus/snelstart-web-mcp/blob/main/docs/development.md) · [MIT license](https://github.com/Martijn-minus/snelstart-web-mcp/blob/main/LICENSE) · [Usage and liability](https://github.com/Martijn-minus/snelstart-web-mcp/blob/main/NOTICE.md) · [Latest release](https://github.com/Martijn-minus/snelstart-web-mcp/releases/latest)

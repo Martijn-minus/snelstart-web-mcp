@@ -1,8 +1,10 @@
 [project]
 name = "snelstart-web-mcp"
-version = "2026.11.27.2"
+version = "2026.12.7.1"
 description = "Local MCP for SnelStart Web with automatic sign-in and token renewal"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE.md"]
 requires-python = ">=3.11"
 dependencies = ["mcp>=1.26,<2", "httpx>=0.28,<1", "keyring>=25.7,<26", "packaging>=24,<27", "pydantic>=2.12,<3", "rich>=14,<16", "tomlkit>=0.13,<1"]
 
@@ -40,7 +42,7 @@ packages = ["src/snelstart_mcp"]
 
 [tool.hatch.build.targets.sdist]
 only-include = [
-    "src/snelstart_mcp", "tests", "README.md", "README.nl.md", "NOTICE.md", "pyproject.toml", "install.sh",
+    "src/snelstart_mcp", "tests", "README.md", "README.nl.md", "LICENSE", "NOTICE.md", "pyproject.toml", "install.sh",
     "AGENTS.md", "docs", ".agents", ".codex-plugin/plugin.json", ".mcp.json", "hooks", "scripts/codex", "server.json",
 ]
 
